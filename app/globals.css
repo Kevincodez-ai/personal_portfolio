@@ -1,26 +1,133 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body {
+  color: #ffffff;
+  background: #111; /* optional: makes text pop */
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
+.kevin {
+  font-size: 4rem;
+  text-align: center;
+  font-family: "Copperplate Gothic Bold", sans-serif;
+  color: grey;
+  text-shadow: 2px 2px #000000;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* typewriter effect */
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 4px solid black;
+  width: 28ch; /* length of your full text */
+  animation: typing 3s steps(28), blink 0.75s step-end infinite;
+}
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 28ch;
+  } /* must match .kevin width */
+}
+@keyframes blink {
+  50% {
+    border-color: transparent;
   }
 }
+.next_1 {
+  display: block;
+  text-align: center;
+  margin-top: -500px;
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  background: black;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-family: "Copperplate Gothic Bold", sans-serif;
+  width: 200px;
+  margin-left: auto;
+  margin-right: auto;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+  animation-delay: 3s;
+
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  transition: transfor 1s, background 1s;
+}
+.next_1:hover {
+  transform: scale(1.2);
+  background: grey;
+  color: black;
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+.navBar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #222;
+  padding: 20px 0;
+  border-bottom: 2px solid #444;
+  border-radius: 0 0 10px 10px;
+  text-decoration: none;
+  text-align: center;
+  font-family: "Copperplate Gothic Bold", sans-serif;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.nav {
+  color: white;
+  text-decoration: none;
+
+  padding: 10px;
+  border-radius: 5px;
+  transition: color 0.3s, transform 0.3s;
+}
+.nav:hover {
+  color: grey;
+  transform: scale(1.1);
+}
+.navBar1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: #222;
+  padding: 5px 0;
+  border-bottom: 2px solid #444;
+  border-radius: 0 0 10px 10px;
+  text-decoration: none;
+  text-align: center;
+  font-family: "Copperplate Gothic Bold", sans-serif;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.header {
+  text-align: center;
+  font-size: 4rem;
+  margin-top: 200px;
+
+  font-family: "Copperplate Gothic Bold", sans-serif;
+}
+.profile {
+  margin-top: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+  border-radius: 50%;
+  width: 450px;
+  height: 450px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
